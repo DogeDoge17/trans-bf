@@ -1,0 +1,6 @@
+.zig-cache/
+zig-out/
+test.c
+testme
+result
+result/
